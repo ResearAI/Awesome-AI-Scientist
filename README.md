@@ -131,6 +131,7 @@ Recent news, announcements, and noteworthy updates circulating in the AI researc
 | [SciKit-LLM](https://github.com/iryna-kondr/scikit-llm) | Integration of LLMs into scientific workflows. | ![](https://img.shields.io/github/stars/iryna-kondr/scikit-llm?style=social) | [GitHub](https://github.com/iryna-kondr/scikit-llm) |
 | [CoScientist](https://github.com/gomesgroup/coscientist) | Autonomous chemical research with LLMs. | ![](https://img.shields.io/github/stars/gomesgroup/coscientist?style=social) | [GitHub](https://github.com/gomesgroup/coscientist) |
 | [PaperRobot](https://github.com/EagleW/PaperRobot) | Incremental Draft Generation of Scientific Ideas. | ![](https://img.shields.io/github/stars/EagleW/PaperRobot?style=social) | [GitHub](https://github.com/EagleW/PaperRobot) |
+| [Z-Factor](https://github.com/nazeeh111/Z-Factor) | Lightweight Python framework for reproducible AI-agent research, with resumable evidence records and one-command offline replay. | ![](https://img.shields.io/github/stars/nazeeh111/Z-Factor?style=social) | [GitHub](https://github.com/nazeeh111/Z-Factor) |
 
 
 <!-- omit in toc -->
